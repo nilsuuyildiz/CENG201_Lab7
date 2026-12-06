@@ -1,0 +1,11 @@
+/*
+Nilsu Yıldız
+240444020
+30.11.2026
+ */
+QUESTIONS:
+1. What would happen if we placed queue2.enqueue(value) before the recursive call?
+Answer-> The queue would not be reversed. Instead, the elements would be copied into queue2 in their original FIFO order (10 -> 20 -> 30 -> 40 -> 50) because each element would be enqueued immediately as it is dequeued from queue1, rather than waiting for the recursive call stack to unwind.
+
+2. What is the time complexity?
+Answer-> O(n), where n is the number of elements in the queue. Each element is dequeued once and enqueued once in O(1) time across n recursive calls (with O(n) auxiliary space due to the recursion call stack).
